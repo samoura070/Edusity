@@ -5,7 +5,7 @@ A responsive educational website built with React, designed to showcase universi
 
 ## Application Preview
 
-![Edusity Homepage](Dashboard.webp)
+![Edusity Homepage](Dashboard.png)
 
 ## Features
 
